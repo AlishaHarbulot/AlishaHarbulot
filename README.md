@@ -4,8 +4,8 @@
 
 My favourite design question is **“What would feel natural here?”**
 
-When a line in a song sounds off, I want to pause and describe what I heard. That small moment is the kind of thing I build for.
+I build tools that help people make their own music and videos. Right now, I’m also working on a game.
 
-I bring my background in psychology to creative software, from music and video tools to interactive quizzes. I’m also learning game development, one small experiment at a time.
+My background in psychology sparks ideas about how people create and play. The nerd in me loves turning those ideas into code. I’m always learning, and I try to make each project a little better than the last.
 
-[Visit my website](https://www.abelleharbulot.com) &nbsp; · &nbsp; [Explore my quiz project](https://github.com/AlishaHarbulot/Free-Quiz-for-My-Website)
+[Visit my website](https://www.abelleharbulot.com)
